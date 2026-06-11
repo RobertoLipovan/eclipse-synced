@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature
+      id="com.sage.x3.xdt.nl1"
+      label="%featureName"
+      version="2.2.0.rev001-20251105-1826"
+      provider-name="%providerName">
+
+   <description>
+      %description
+   </description>
+
+   <copyright>
+      Copyright (c) Sage 2000 - 2012. 
+All Rights Reserved.
+   </copyright>
+
+   <license url="%licenseURL">
+      %license
+   </license>
+
+   <url>
+      <update url="https://plugin-x3.sagex3.com/safex3/studio/1.2/updates"/>
+   </url>
+
+   <requires>
+      <import feature="com.sage.x3.xdt" version="2.0.4" match="greaterOrEqual"/>
+   </requires>
+
+   <plugin
+         id="com.sage.x3.xdt.dltk.core.nl1"
+         download-size="5"
+         install-size="6"
+         version="2.2.0.rev001-20251105-1826"
+         fragment="true"
+         unpack="false"/>
+
+   <plugin
+         id="com.sage.x3.xdt.dltk.ui.nl1"
+         download-size="9"
+         install-size="15"
+         version="2.2.0.rev001-20251105-1826"
+         fragment="true"
+         unpack="false"/>
+
+   <plugin
+         id="com.sage.x3.xdt.common.core.nl1"
+         download-size="5"
+         install-size="6"
+         version="2.2.0.rev001-20251105-1826"
+         fragment="true"/>
+
+   <plugin
+         id="com.sage.x3.xdt.common.ui.nl1"
+         download-size="9"
+         install-size="10"
+         version="2.2.0.rev001-20251105-1826"
+         fragment="true"/>
+
+   <plugin
+         id="com.sage.x3.xdt.dltk.console.ui.nl1"
+         download-size="5"
+         install-size="5"
+         version="2.2.0.rev001-20251105-1826"
+         fragment="true"
+         unpack="false"/>
+
+   <plugin
+         id="com.sage.x3.xdt.dltk.launching.nl1"
+         download-size="4"
+         install-size="5"
+         version="2.2.0.rev001-20251105-1826"
+         fragment="true"
+         unpack="false"/>
+
+   <plugin
+         id="com.sage.x3.xdt.dltk.debug.nl1"
+         download-size="4"
+         install-size="4"
+         version="2.2.0.rev001-20251105-1826"
+         fragment="true"
+         unpack="false"/>
+
+   <plugin
+         id="com.sage.x3.xdt.dltk.debug.ui.nl1"
+         download-size="9"
+         install-size="11"
+         version="2.2.0.rev001-20251105-1826"
+         fragment="true"
+         unpack="false"/>
+
+   <plugin
+         id="com.sage.x3.xdt.dltk.formatter.nl1"
+         download-size="6"
+         install-size="5"
+         version="2.2.0.rev001-20251105-1826"
+         fragment="true"
+         unpack="false"/>
+
+</feature>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?compositeMetadataRepository version='1.0.0'?>
+<repository name='Safe X3 Studio repositories' type='org.eclipse.equinox.internal.p2.metadata.repository.CompositeMetadataRepository' version='1'>
+  <properties size='2'>
+    <property name='p2.timestamp' value='1755714857528'/>
+    <property name='p2.compressed' value='true'/>
+  </properties>
+  <children size='6'>
+    <child location='2.1.10.rev002'/>
+    <child location='2.1.10.rev001'/>
+    <child location='2.1.9.rev001'/>
+    <child location='2.1.8.rev001'/>
+    <child location='2.1.7.rev001'/>
+    <child location='2.1.6.rev001'/>
+  </children>
+</repository>

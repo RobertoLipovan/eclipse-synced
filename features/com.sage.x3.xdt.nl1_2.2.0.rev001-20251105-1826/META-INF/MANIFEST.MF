@@ -1,0 +1,23 @@
+Manifest-Version: 1.0
+Archiver-Version: Plexus Archiver
+Built-By: VssAdministrator
+Created-By: Apache Maven 3.2.3
+Build-Jdk: 1.8.0_462
+
+Name: feature.xml
+SHA-256-Digest: 68/t1WHuqWH/BxtG0yAvinCDTUkk13Qw22vcfpcC+hA=
+
+Name: META-INF/maven/com.sage.x3.xdt-studio/com.sage.x3.xdt.nl1/pom.pr
+ operties
+SHA-256-Digest: wPRexPjKhTIlCjrLl7TDTMIeVHRJwa8SELk/gg1OSzk=
+
+Name: feature.properties
+SHA-256-Digest: WbnRsMQtsYJvwR0PDoHBkeCPsfno45dDNEjM5PXuja4=
+
+Name: license.html
+SHA-256-Digest: yHSGh96ImsciLJFvcn4SMcyrfJKKixmWskVk1JRlndA=
+
+Name: META-INF/maven/com.sage.x3.xdt-studio/com.sage.x3.xdt.nl1/pom.xm
+ l
+SHA-256-Digest: e74E7dvNy2Xmsx0ha3mVe90QD39y3T5fWXQ7L+X8G2k=
+
